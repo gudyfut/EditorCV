@@ -101,14 +101,14 @@
         {
           "id": "exp_1",
           "titulo": "Full-Stack Developer (Contractor)",
-          "descricao": "SIMCafé\nDevelopment of a complete internal system for entering and analyzing coffee farm data.\nFrontend: React + Vite; Backend: Node.js + Express + Prisma; PostgreSQL, AWS",
+          "descricao": "SIMCafé\nFull-stack application for recording and analyzing coffee farm consultations. Dashboards consolidate farm-level data to help staff advise clients. The frontend uses React and Vite. The backend runs on AWS with Node.js, Express, Prisma and PostgreSQL.",
           "data": "11/2025 - Present",
           "local": ""
         },
         {
           "id": "exp_2",
           "titulo": "Software Development Intern",
-          "descricao": "Golden Rastreamento\nI used Python to connect chatbots to the company’s financial systems through an API. I analyzed and processed data to automate internal workflows.",
+          "descricao": "Golden Rastreamento\nPython integration connecting chatbots to the company’s financial systems through an API. Data analysis and processing to automate internal workflows.",
           "data": "11/2024 - 04/2025",
           "local": ""
         }
@@ -137,14 +137,14 @@
         {
           "id": "proj_0",
           "titulo": "Multi-agent workflow for B2B prospecting",
-          "descricao": "I am developing a workflow that filters Brazilian business registry records against a target customer profile. Hermes Agent researches each company and structures the findings for a coding agent that generates a personalized landing page. The final step automates deployment to Vercel.",
-          "data": "Present",
+          "descricao": "The workflow filters Brazilian business registry records against a target customer profile. Hermes Agent researches each company and structures the findings for a coding agent. The coding agent uses this information to generate a personalized landing page for automatic deployment to Vercel.",
+          "data": "In development",
           "local": ""
         },
         {
           "id": "proj_1",
           "titulo": "CryptoCasting | Machine learning for cryptocurrency markets (undergraduate thesis)",
-          "descricao": "I investigated whether neural networks could predict daily returns for four cryptocurrencies. I processed Binance price and volume data with pandas and NumPy, adapted CryptoMamba in PyTorch and compared its forecasts with those of LSTM networks. I used time-based validation and backtesting to evaluate trading strategies.",
+          "descricao": "CryptoCasting compares a PyTorch adaptation of CryptoMamba with LSTM networks to forecast daily returns for four cryptocurrencies. The data pipeline uses pandas and NumPy to process historical prices and trading volumes from Binance. Time-based validation measures forecast accuracy, while backtesting evaluates trading strategies.",
           "data": "2026",
           "local": ""
         }

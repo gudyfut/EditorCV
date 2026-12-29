@@ -101,14 +101,14 @@
         {
           "id": "exp_1",
           "titulo": "Desenvolvedor Fullstack (Contractor)",
-          "descricao": "SIMCafé\nDesenvolvimento de sistema interno completo de inserção e analise de dados de fazendas de café\nFrontend React + Vite; Backend Node.js + Express + Prisma; PostgreSQL, AWS",
+          "descricao": "SIMCafé\nAplicação full stack para registro e análise de consultas a fazendas de café. Os painéis consolidam dados por fazenda para orientar a equipe no atendimento aos clientes. A interface usa React e Vite. O backend combina Node.js, Express e Prisma com PostgreSQL em ambiente AWS.",
           "data": "11/2025 - Presente",
           "local": ""
         },
         {
           "id": "exp_2",
           "titulo": "Programador Estagiário",
-          "descricao": "Golden Rastreamento\nIntegrei chatbots aos sistemas financeiros da empresa via API em Python. Analisei e tratei dados para automatizar rotinas internas.",
+          "descricao": "Golden Rastreamento\nIntegração de chatbots aos sistemas financeiros da empresa via API em Python. Análise e tratamento de dados para automação de rotinas internas.",
           "data": "11/2024 - 04/2025",
           "local": ""
         }
@@ -137,14 +137,14 @@
         {
           "id": "proj_0",
           "titulo": "Fluxo de agentes de IA para prospecção B2B",
-          "descricao": "Desenvolvo um fluxo que seleciona empresas em uma base de CNPJs conforme o perfil de cliente desejado. O Hermes Agent pesquisa cada empresa e organiza as informações para um agente de programação, que gera uma landing page personalizada. A etapa final automatiza a publicação na Vercel.",
-          "data": "Atual",
+          "descricao": "O fluxo filtra empresas em uma base de CNPJs conforme o perfil de cliente desejado. O Hermes Agent pesquisa cada empresa e estrutura os dados para um agente de programação. Com essas informações, o agente gera uma landing page personalizada para publicação automática na Vercel.",
+          "data": "Em desenvolvimento",
           "local": ""
         },
         {
           "id": "proj_1",
           "titulo": "CryptoCasting | Machine learning no mercado de criptomoedas (TCC)",
-          "descricao": "Investiguei se redes neurais conseguem prever os retornos diários de quatro criptomoedas. Processei séries de preços e volumes da Binance com pandas e NumPy e adaptei a arquitetura CryptoMamba em PyTorch. Comparei as previsões com as de redes LSTM e avaliei estratégias por meio de validação temporal e backtesting.",
+          "descricao": "O CryptoCasting compara uma adaptação do CryptoMamba em PyTorch com redes LSTM na previsão de retornos diários de quatro criptomoedas. O processamento de preços e volumes da Binance usa pandas e NumPy. A validação temporal mede a precisão das previsões e o backtesting avalia as estratégias de negociação.",
           "data": "2026",
           "local": ""
         }
