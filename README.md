@@ -52,7 +52,7 @@ O TXT será salvo em `input/resumes/curriculo-antigo.txt`. O Codex interpreta as
 | `output/resumes/` | PDFs exportados |
 | `examples/` | Modelo neutro, sem os dados do autor |
 
-Os arquivos pessoais nas três primeiras pastas são ignorados pelo Git. Os JSONs em `public/resumes/` são exemplos públicos e entram no site publicado. Para editar um JSON pessoal na interface, clique em **Abrir JSON**. Para mudar o padrão do aplicativo, substitua explicitamente `public/resumes/resume-data.json`.
+O Git ignora os arquivos pessoais nas três primeiras pastas, exceto os PDFs padrão em português e inglês. Os JSONs em `public/resumes/` são exemplos públicos e entram no site publicado. Para editar um JSON pessoal na interface, clique em **Abrir JSON**. Para mudar o padrão do aplicativo, substitua explicitamente `public/resumes/resume-data.json`.
 
 ## Exportar PDF pelo terminal
 

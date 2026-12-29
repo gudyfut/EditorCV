@@ -52,7 +52,7 @@
         {
           "label": "Coding Agents",
           "itens": [
-            "Codex CLI",
+            "Codex",
             "OpenCode"
           ]
         },
@@ -99,13 +99,6 @@
       "titulo": "EXPERIENCE",
       "itens": [
         {
-          "id": "exp_0",
-          "titulo": "Co-Founder & AI Systems Developer",
-          "descricao": "While Digital • Early-stage company being founded with three partners\nDevelopment of B2B digital solutions using AI and modern technologies. One of the products under development consists of a multi-agent AI pipeline that queries a Brazilian company registration (CNPJ) database, qualifies companies based on their fit with the target customer profile, and uses Hermes Agent to research and structure data about each business. The collected context is passed to a Coding Agent, which generates personalized landing pages that are automatically deployed to Vercel with a public URL.",
-          "data": "Present",
-          "local": ""
-        },
-        {
           "id": "exp_1",
           "titulo": "Full-Stack Developer (Contractor)",
           "descricao": "SIMCafé\nDevelopment of a complete internal system for entering and analyzing coffee farm data.\nFrontend: React + Vite; Backend: Node.js + Express + Prisma; PostgreSQL, AWS",
@@ -115,7 +108,7 @@
         {
           "id": "exp_2",
           "titulo": "Software Development Intern",
-          "descricao": "Golden Rastreamento\nDevelopment of system integrations via REST APIs in Python, including integrations with chatbots and the company's financial systems. Data analysis and processing for automating internal processes.",
+          "descricao": "Golden Rastreamento\nI used Python to connect chatbots to the company’s financial systems through an API. I analyzed and processed data to automate internal workflows.",
           "data": "11/2024 - 04/2025",
           "local": ""
         }
@@ -125,13 +118,36 @@
       "id": "competencias",
       "tipo": "list",
       "visivel": true,
-      "ordem": 5,
+      "ordem": 6,
       "titulo": "CORE COMPETENCIES",
       "itens": [
         "Fast adaptation to new technologies and contexts, with constant learning",
         "Proactivity and autonomy in developing solutions and optimizing processes",
         "Systemic and analytical approach to problem solving",
         "Clear communication and ease of collaborating with multidisciplinary and international teams"
+      ]
+    },
+    {
+      "id": "projetos",
+      "tipo": "timeline",
+      "visivel": true,
+      "ordem": 5,
+      "titulo": "PROJECTS",
+      "itens": [
+        {
+          "id": "proj_0",
+          "titulo": "Multi-agent workflow for B2B prospecting",
+          "descricao": "I am developing a workflow that filters Brazilian business registry records against a target customer profile. Hermes Agent researches each company and structures the findings for a coding agent that generates a personalized landing page. The final step automates deployment to Vercel.",
+          "data": "Present",
+          "local": ""
+        },
+        {
+          "id": "proj_1",
+          "titulo": "CryptoCasting | Machine learning for cryptocurrency markets (undergraduate thesis)",
+          "descricao": "I investigated whether neural networks could predict daily returns for four cryptocurrencies. I processed Binance price and volume data with pandas and NumPy, adapted CryptoMamba in PyTorch and compared its forecasts with those of LSTM networks. I used time-based validation and backtesting to evaluate trading strategies.",
+          "data": "2026",
+          "local": ""
+        }
       ]
     }
   ]

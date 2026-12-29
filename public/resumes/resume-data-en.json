@@ -1,7 +1,7 @@
 {
   "meta": {
     "nome": "MURILO R. F. MONFERRARI",
-    "cargo": "Full-Stack Developer | Artificial Intelligence",
+    "cargo": "AI Automation | Multi-Agent Workflows | Full-Stack Development",
     "telefone": "+55 (35) 999121807",
     "email": "murilorfm@gmail.com",
     "github": "github.com/gudyfut",
@@ -24,7 +24,7 @@
       "visivel": true,
       "ordem": 1,
       "titulo": "PROFESSIONAL OBJECTIVE",
-      "conteudo": "Work as a full-stack developer in international teams, focusing on integrating artificial intelligence into software systems and automating workflows."
+      "conteudo": "Join an international team to automate business processes with AI agents, integrate existing systems and build full-stack applications."
     },
     {
       "id": "sobre",
@@ -32,7 +32,7 @@
       "visivel": true,
       "ordem": 2,
       "titulo": "PROFESSIONAL SUMMARY",
-      "conteudo": "Computer Science student at UNIFEI (8th semester) with experience in full-stack applications, REST API integrations, and process automation. Develop systems with React, Node.js, Python, and PostgreSQL and B2B solutions with multi-agent AI workflows. Knowledge of Machine Learning and ongoing study of architectures, structures, and tools for full-stack software development."
+      "conteudo": "I build full-stack applications and AI agent workflows that automate company research and personalized landing page creation. I have integrated chatbots with financial systems in Python and currently build dashboards for the coffee industry. For my Computer Science thesis at UNIFEI, I studied how well neural networks can predict cryptocurrency returns."
     },
     {
       "id": "skills",
@@ -42,18 +42,31 @@
       "titulo": "TECHNICAL SKILLS AND LANGUAGES",
       "grupos": [
         {
-          "label": "Frontend",
+          "label": "AI and automation",
           "itens": [
-            "React",
-            "Next.js",
-            "Vite"
+            "Multi-agent workflows",
+            "Process automation",
+            "Hermes Agent",
+            "Codex",
+            "OpenCode"
+          ]
+        },
+        {
+          "label": "Machine learning",
+          "itens": [
+            "PyTorch",
+            "pandas",
+            "NumPy",
+            "Time series",
+            "Backtesting"
           ]
         },
         {
           "label": "Backend and data",
           "itens": [
-            "Node.js",
             "Python",
+            "Node.js",
+            "API",
             "Express",
             "NestJS",
             "Fastify",
@@ -62,31 +75,20 @@
           ]
         },
         {
+          "label": "Frontend",
+          "itens": [
+            "React",
+            "Next.js",
+            "Vite"
+          ]
+        },
+        {
           "label": "Infrastructure and version control",
           "itens": [
             "Docker",
             "Git",
             "AWS",
-            "Vercel"
-          ]
-        },
-        {
-          "label": "AI and automation",
-          "itens": [
-            "Multi-agent workflows",
-            "AI integration into software systems",
-            "Hermes Agent",
-            "Codex CLI",
-            "OpenCode"
-          ]
-        },
-        {
-          "label": "Areas of knowledge",
-          "itens": [
-            "Systems integration through REST APIs",
-            "Process automation",
-            "Data analysis",
-            "Machine Learning",
+            "Vercel",
             "DevOps"
           ]
         },
@@ -125,14 +127,14 @@
         {
           "id": "exp_0",
           "titulo": "Full-Stack Developer (Contractor)",
-          "descricao": "SIMCafé\nContinuously develop a system for recording data from coffee farm consultations, analysis, and dashboards. The solution gives staff visibility into farm data and supports decision-making and feedback to clients. Use React, Vite, Node.js, Express, Prisma, PostgreSQL, and AWS.",
+          "descricao": "SIMCafé\nI build software to record coffee farm consultations and turn the data into dashboards that help staff make decisions and advise clients. I develop the interface with React and Vite and the backend with Node.js, Express, Prisma and PostgreSQL on AWS.",
           "data": "11/2025 - Present",
           "local": ""
         },
         {
           "id": "exp_1",
           "titulo": "Software Development Intern",
-          "descricao": "Golden Rastreamento\nDeveloped integrations through REST APIs in Python, connecting chatbots and the company's financial systems. Analyzed and processed data to automate internal processes.",
+          "descricao": "Golden Rastreamento\nI used Python to connect chatbots to the company’s financial systems through an API. I analyzed and processed data to automate internal workflows.",
           "data": "11/2024 - 04/2025",
           "local": ""
         }
@@ -147,9 +149,16 @@
       "itens": [
         {
           "id": "proj_0",
-          "titulo": "Co-founder and AI Systems Developer",
-          "descricao": "While Digital • Company being founded with three other partners\nDevelop B2B digital solutions with AI, including a multi-agent pipeline under development. The workflow queries a database of Brazilian company registration numbers (CNPJs), qualifies companies against a target profile, and uses Hermes Agent to research and structure business data. The resulting context feeds a coding agent to generate personalized landing pages, with automated deployment to Vercel and a public link.",
+          "titulo": "Multi-agent workflow for B2B prospecting",
+          "descricao": "I am developing a workflow that filters Brazilian business registry records against a target customer profile. Hermes Agent researches each company and structures the findings for a coding agent that generates a personalized landing page. The final step automates deployment to Vercel.",
           "data": "Present",
+          "local": ""
+        },
+        {
+          "id": "proj_1",
+          "titulo": "CryptoCasting | Machine learning for cryptocurrency markets (undergraduate thesis)",
+          "descricao": "I investigated whether neural networks could predict daily returns for four cryptocurrencies. I processed Binance price and volume data with pandas and NumPy, adapted CryptoMamba in PyTorch and compared its forecasts with those of LSTM networks. I used time-based validation and backtesting to evaluate trading strategies.",
+          "data": "2026",
           "local": ""
         }
       ]

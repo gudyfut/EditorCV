@@ -1,6 +1,6 @@
 # PDFs exportados
 
-Os PDFs gerados pelo terminal são salvos aqui por padrão. Eles são ignorados pelo Git.
+Os PDFs gerados pelo terminal são salvos aqui por padrão. O Git acompanha `resume-data.pdf` e `resume-data-en.pdf`, gerados a partir dos JSONs de mesmo nome em `public/resumes/`. Os demais PDFs ficam ignorados.
 
 ```bash
 npm run resume:pdf -- resumes/meu-curriculo.json

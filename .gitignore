@@ -52,3 +52,5 @@ uploads/
 !/resumes/README.md
 /output/resumes/*
 !/output/resumes/README.md
+!/output/resumes/resume-data.pdf
+!/output/resumes/resume-data-en.pdf

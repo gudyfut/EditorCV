@@ -52,7 +52,7 @@
         {
           "label": "Coding Agents",
           "itens": [
-            "Codex CLI",
+            "Codex",
             "OpenCode"
           ]
         },
@@ -99,13 +99,6 @@
       "titulo": "EXPERIÊNCIA",
       "itens": [
         {
-          "id": "exp_0",
-          "titulo": "Cofundador & Desenvolvedor de Sistemas com IA",
-          "descricao": "While Digital • Empresa em fase de fundação com outros três sócios\nDesenvolvimento de solucoes digitais B2B com IA e tecnologias atuais. um dos produtos sendo desenvolvidos consiste em um pipeline multiagente de IA: consulta uma base de CNPJs, qualifica empresas com maior aderência ao perfil-alvo e utiliza o Hermes Agent para pesquisar e estruturar dados sobre cada negócio. Os contextos coletados alimentam um Coding Agent que gera landing pages personalizadas publicadas automaticamente na Vercel com um link público.",
-          "data": "Presente",
-          "local": ""
-        },
-        {
           "id": "exp_1",
           "titulo": "Desenvolvedor Fullstack (Contractor)",
           "descricao": "SIMCafé\nDesenvolvimento de sistema interno completo de inserção e analise de dados de fazendas de café\nFrontend React + Vite; Backend Node.js + Express + Prisma; PostgreSQL, AWS",
@@ -115,7 +108,7 @@
         {
           "id": "exp_2",
           "titulo": "Programador Estagiário",
-          "descricao": "Golden Rastreamento \nDesenvolvimento de integrações de sistemas via API REST em Python, incluindo integração com chatbots e sistemas financeiros da empresa. Análise e tratamento de dados para automação de processos internos.",
+          "descricao": "Golden Rastreamento\nIntegrei chatbots aos sistemas financeiros da empresa via API em Python. Analisei e tratei dados para automatizar rotinas internas.",
           "data": "11/2024 - 04/2025",
           "local": ""
         }
@@ -125,13 +118,36 @@
       "id": "competencias",
       "tipo": "list",
       "visivel": true,
-      "ordem": 5,
+      "ordem": 6,
       "titulo": "COMPETÊNCIAS",
       "itens": [
         "Rápida adaptação a novas tecnologias e contextos, aprendizado constante",
         "Proatividade e autonomia no desenvolvimento de soluções e otimização de processos",
         "Visão sistêmica e analítica na resolução de problemas",
         "Comunicação clara e facilidade para colaborar com times multidisciplinares e internacionais"
+      ]
+    },
+    {
+      "id": "projetos",
+      "tipo": "timeline",
+      "visivel": true,
+      "ordem": 5,
+      "titulo": "PROJETOS",
+      "itens": [
+        {
+          "id": "proj_0",
+          "titulo": "Fluxo de agentes de IA para prospecção B2B",
+          "descricao": "Desenvolvo um fluxo que seleciona empresas em uma base de CNPJs conforme o perfil de cliente desejado. O Hermes Agent pesquisa cada empresa e organiza as informações para um agente de programação, que gera uma landing page personalizada. A etapa final automatiza a publicação na Vercel.",
+          "data": "Atual",
+          "local": ""
+        },
+        {
+          "id": "proj_1",
+          "titulo": "CryptoCasting | Machine learning no mercado de criptomoedas (TCC)",
+          "descricao": "Investiguei se redes neurais conseguem prever os retornos diários de quatro criptomoedas. Processei séries de preços e volumes da Binance com pandas e NumPy e adaptei a arquitetura CryptoMamba em PyTorch. Comparei as previsões com as de redes LSTM e avaliei estratégias por meio de validação temporal e backtesting.",
+          "data": "2026",
+          "local": ""
+        }
       ]
     }
   ]

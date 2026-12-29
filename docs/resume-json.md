@@ -12,7 +12,7 @@ O contrato verificável está em [`schemas/resume.schema.json`](../schemas/resum
 | `examples/resume-template.json` | Modelo sem informações pessoais |
 | `public/resumes/` | Exemplos públicos; `resume-data.json` é o padrão do aplicativo |
 
-Nas três pastas locais, os arquivos pessoais são ignorados pelo Git. O editor abre um JSON pessoal pelo botão **Abrir JSON**. `public/` entra no site publicado; substituir o padrão é uma escolha explícita.
+O Git ignora os arquivos pessoais nas três pastas locais, exceto os dois PDFs padrão em output/resumes/. O editor abre um JSON pessoal pelo botão **Abrir JSON**. `public/` entra no site publicado; substituir o padrão é uma escolha explícita.
 
 O [guia de CLI](cli.md) detalha os caminhos de entrada e saída, opções nomeadas, aspas e sobrescrita.
 

@@ -9,7 +9,7 @@
 | `output/resumes/` | PDFs gerados pelo comando de terminal |
 | `public/resumes/` | Exemplos públicos e `resume-data.json`, carregado por padrão |
 
-As três pastas locais têm papéis diferentes: **origem → dados editáveis → documento final**. Não são cópias umas das outras. Seus conteúdos são ignorados pelo Git, exceto os guias `README.md`. `public/` é diferente: seu conteúdo entra no site publicado.
+As três pastas locais têm papéis diferentes: **origem → dados editáveis → documento final**. Não são cópias umas das outras. Seus conteúdos são ignorados pelo Git, exceto os guias `README.md` e os dois PDFs padrão em `output/resumes/`. `public/` é diferente: seu conteúdo entra no site publicado.
 
 Ao clicar em **Abrir JSON** no aplicativo local, o seletor mostra diretamente os arquivos de `resumes/` e `public/resumes/`. Não é necessário navegar pelas pastas do computador. **Escolher em outra pasta** abre o seletor nativo para arquivos externos.
 

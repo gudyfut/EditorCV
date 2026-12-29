@@ -1,7 +1,7 @@
 {
   "meta": {
     "nome": "MURILO R. F. MONFERRARI",
-    "cargo": "Desenvolvedor Full-stack | Inteligência Artificial",
+    "cargo": "Automação com IA | Fluxos de agentes | Desenvolvimento full stack",
     "telefone": "+55 (35) 999121807",
     "email": "murilorfm@gmail.com",
     "github": "github.com/gudyfut",
@@ -24,7 +24,7 @@
       "visivel": true,
       "ordem": 1,
       "titulo": "OBJETIVO PROFISSIONAL",
-      "conteudo": "Atuar como desenvolvedor full-stack em equipes internacionais, com foco em integração de inteligência artificial a sistemas e automação de workflows."
+      "conteudo": "Atuar em equipes internacionais desenvolvendo automações com IA, integrando agentes a sistemas de negócio e criando aplicações full stack."
     },
     {
       "id": "sobre",
@@ -32,7 +32,7 @@
       "visivel": true,
       "ordem": 2,
       "titulo": "RESUMO PROFISSIONAL",
-      "conteudo": "Estudante de Ciência da Computação na UNIFEI (8º período), com experiência em aplicações full-stack, integrações via APIs REST e automação de processos. Desenvolvo sistemas com React, Node.js, Python e PostgreSQL e soluções B2B com workflows multiagentes de IA. Conhecimentos em Machine Learning e estudo contínuo de arquiteturas, estruturas e ferramentas para desenvolvimento de sistemas full-stack."
+      "conteudo": "Desenvolvo aplicações full stack e fluxos de agentes de IA para automatizar tarefas como a pesquisa de empresas e a criação de páginas personalizadas. Já integrei chatbots a sistemas financeiros em Python e hoje desenvolvo painéis para o setor cafeeiro. No TCC de Ciência da Computação na UNIFEI, estudei a previsão de retornos de criptomoedas com redes neurais."
     },
     {
       "id": "skills",
@@ -42,18 +42,31 @@
       "titulo": "CONHECIMENTOS TÉCNICOS E IDIOMAS",
       "grupos": [
         {
-          "label": "Frontend",
+          "label": "IA e automação",
           "itens": [
-            "React",
-            "Next.js",
-            "Vite"
+            "Fluxos multiagentes",
+            "Automação de processos",
+            "Hermes Agent",
+            "Codex",
+            "OpenCode"
+          ]
+        },
+        {
+          "label": "Machine learning",
+          "itens": [
+            "PyTorch",
+            "pandas",
+            "NumPy",
+            "Séries temporais",
+            "Backtesting"
           ]
         },
         {
           "label": "Backend e dados",
           "itens": [
-            "Node.js",
             "Python",
+            "Node.js",
+            "API",
             "Express",
             "NestJS",
             "Fastify",
@@ -62,31 +75,20 @@
           ]
         },
         {
+          "label": "Frontend",
+          "itens": [
+            "React",
+            "Next.js",
+            "Vite"
+          ]
+        },
+        {
           "label": "Infraestrutura e versionamento",
           "itens": [
             "Docker",
             "Git",
             "AWS",
-            "Vercel"
-          ]
-        },
-        {
-          "label": "IA e automação",
-          "itens": [
-            "Workflows multiagentes",
-            "Integração de IA a sistemas",
-            "Hermes Agent",
-            "Codex CLI",
-            "OpenCode"
-          ]
-        },
-        {
-          "label": "Áreas de conhecimento",
-          "itens": [
-            "Integração de sistemas via APIs REST",
-            "Automação de processos",
-            "Análise de dados",
-            "Machine Learning (aprendizado de máquina)",
+            "Vercel",
             "DevOps"
           ]
         },
@@ -124,14 +126,14 @@
         {
           "id": "exp_0",
           "titulo": "Desenvolvedor Full-stack (prestador de serviços)",
-          "descricao": "SIMCafé\nDesenvolvo continuamente um sistema para registro de dados de consultas às fazendas de café, análise e dashboards. A solução apoia a visão dos funcionários sobre as fazendas, a tomada de decisões e o feedback aos clientes. Utilizo React, Vite, Node.js, Express, Prisma, PostgreSQL e AWS.",
+          "descricao": "SIMCafé\nDesenvolvo um sistema para registrar consultas a fazendas de café e analisar os dados em painéis que orientam as decisões da equipe e o retorno aos clientes. Construo a interface com React e Vite e o backend com Node.js, Express, Prisma e PostgreSQL em ambiente AWS.",
           "data": "11/2025 - Atual",
           "local": ""
         },
         {
           "id": "exp_1",
           "titulo": "Programador Estagiário",
-          "descricao": "Golden Rastreamento\nDesenvolvi integrações via APIs REST em Python, conectando chatbots e sistemas financeiros da empresa. Analisei e tratei dados para automatizar processos internos.",
+          "descricao": "Golden Rastreamento\nIntegrei chatbots aos sistemas financeiros da empresa via API em Python. Analisei e tratei dados para automatizar rotinas internas.",
           "data": "11/2024 - 04/2025",
           "local": ""
         }
@@ -146,9 +148,16 @@
       "itens": [
         {
           "id": "proj_0",
-          "titulo": "Cofundador e desenvolvedor de sistemas com IA",
-          "descricao": "While Digital • Empresa em fase de fundação com outros três sócios\nDesenvolvo soluções digitais B2B com IA, incluindo um pipeline multiagente em desenvolvimento. O fluxo consulta uma base de CNPJs, qualifica empresas por aderência ao perfil-alvo e utiliza o Hermes Agent para pesquisar e estruturar dados. Os contextos alimentam um agente de programação para gerar landing pages personalizadas, com publicação automática na Vercel e link público.",
+          "titulo": "Fluxo de agentes de IA para prospecção B2B",
+          "descricao": "Desenvolvo um fluxo que seleciona empresas em uma base de CNPJs conforme o perfil de cliente desejado. O Hermes Agent pesquisa cada empresa e organiza as informações para um agente de programação, que gera uma landing page personalizada. A etapa final automatiza a publicação na Vercel.",
           "data": "Atual",
+          "local": ""
+        },
+        {
+          "id": "proj_1",
+          "titulo": "CryptoCasting | Machine learning no mercado de criptomoedas (TCC)",
+          "descricao": "Investiguei se redes neurais conseguem prever os retornos diários de quatro criptomoedas. Processei séries de preços e volumes da Binance com pandas e NumPy e adaptei a arquitetura CryptoMamba em PyTorch. Comparei as previsões com as de redes LSTM e avaliei estratégias por meio de validação temporal e backtesting.",
+          "data": "2026",
           "local": ""
         }
       ]
